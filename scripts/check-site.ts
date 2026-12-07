@@ -56,7 +56,7 @@ try {
     }
   }
 
-  for (const directory of ['nyangnyangbox', 'parcelstack', 'pacelstack', 'stuntbiketour']) {
+  for (const directory of ['bloxnix', 'nyangnyangbox', 'parcelstack', 'pacelstack', 'stuntbiketour']) {
     await checkCopiedFiles(resolve(root, directory), resolve(dist, directory));
   }
   assert.deepEqual(await readFile(join(dist, 'app-ads.txt')), await readFile(join(root, 'app-ads.txt')));

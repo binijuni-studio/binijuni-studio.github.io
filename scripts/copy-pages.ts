@@ -5,7 +5,7 @@ const root = resolve(import.meta.dirname, '..');
 const studio = resolve(root, 'parcelstack/studio');
 await mkdir(resolve(root, 'dist'), { recursive: true });
 
-for (const entry of ['nyangnyangbox', 'parcelstack', 'pacelstack', 'stuntbiketour', 'app-ads.txt']) {
+for (const entry of ['bloxnix', 'nyangnyangbox', 'parcelstack', 'pacelstack', 'stuntbiketour', 'app-ads.txt']) {
   await cp(resolve(root, entry), resolve(root, 'dist', entry), {
     recursive: true,
     filter: (source) => source !== studio && !source.startsWith(studio + sep),
