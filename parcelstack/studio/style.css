@@ -122,6 +122,26 @@ a:hover > .art-plus { transform: rotate(90deg); background: white; }
 .bike-art { height: auto; aspect-ratio: 1672 / 941; background: #081321; }
 .bike-art > img { width: 100%; height: auto; aspect-ratio: 1672 / 941; object-fit: contain; }
 .bike-art .image-label { background: #314e42; color: #e4ebd4; font-family: Georgia, serif; font-style: italic; font-size: 17px; }
+.blox-card { margin-top: 36px; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 24px; padding: 44px 52px; border-radius: 10px; overflow: hidden; color: #f6f2ff; background: radial-gradient(520px 320px at 85% 30%, #5b22b8aa, transparent 70%), radial-gradient(420px 260px at 0 100%, #ff4fd033, transparent 70%), #120a33; }
+.blox-logo { width: 190px; height: auto; margin: 0 0 14px -6px; }
+.blox-genre { display: inline-block; font-size: 12px; letter-spacing: 1.4px; color: #52e5ff; border: 1px solid #52e5ff; border-radius: 20px; padding: 2px 11px; }
+.blox-card h3 { font-size: 30px; line-height: 1.4; margin-top: 16px; }
+.blox-card h3 span { color: #ffcf4a; }
+.blox-card p { margin-top: 12px; color: #bdb2e6; font-size: 15px; }
+.blox-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.blox-chips span { font-size: 11px; font-weight: 800; font-style: italic; letter-spacing: .6px; padding: 3px 11px; border-radius: 20px; color: #ffcf4a; background: #ffffff14; border: 1px solid #ffffff26; }
+.blox-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 26px; }
+.blox-button { color: #120a33; background: #ffcf4a; }
+.blox-button:hover { background: #ffdc7a; transform: translateY(-2px); }
+.blox-soon { font-size: 12px; color: #bdb2e6; }
+.blox-shots { position: relative; display: block; height: 340px; }
+.blox-shots .shot { position: absolute; width: 190px; height: auto; border-radius: 16px; border: 2px solid #ffffff2e; box-shadow: 0 14px 40px #00000066, 0 0 36px #b13cff55; transition: transform .5s; }
+.shot-left { left: 4%; top: 36px; transform: rotate(-9deg); }
+.shot-right { right: 4%; top: 28px; transform: rotate(9deg); }
+.shot-main { left: 50%; top: 0; width: 220px !important; transform: translateX(-50%); z-index: 1; }
+.blox-shots:hover .shot-left { transform: rotate(-12deg) translateX(-6px); }
+.blox-shots:hover .shot-right { transform: rotate(12deg) translateX(6px); }
+.blox-shots:hover .shot-main { transform: translateX(-50%) scale(1.04); }
 .game-info { display: flex; justify-content: space-between; align-items: end; gap: 15px; margin-block: 24px 9px; }
 .game-info .eyebrow { font-size: 12px; color: #697d65; letter-spacing: 1.6px; margin-bottom: 5px; }
 .game-info h3 { font-size: 25px; letter-spacing: -.8px; line-height: 1.4; }
@@ -385,4 +405,12 @@ a:hover > .art-plus { transform: rotate(90deg); background: white; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *:before, *:after { transition: none !important; }
+}
+
+@media (max-width: 900px) {
+  .blox-card { grid-template-columns: 1fr; padding: 32px 24px 28px; gap: 8px; margin-top: 30px; }
+  .blox-card h3 { font-size: 26px; }
+  .blox-shots { height: 300px; max-width: 420px; width: 100%; margin: 12px auto 0; }
+  .blox-shots .shot { width: 150px; }
+  .shot-main { width: 175px !important; }
 }
